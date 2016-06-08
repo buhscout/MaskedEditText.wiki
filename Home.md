@@ -10,7 +10,7 @@
         app:forward_mask="true"/>
 ```
 
-## Supports mask symbols:
+### Supports mask symbols:
 * **\d** - Any digit
 * **\c** - Any char
 * **\C** - Uppercase char
