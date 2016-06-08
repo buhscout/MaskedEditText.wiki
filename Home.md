@@ -1,13 +1,13 @@
 # Usage
 
 `<com.scout.maskededittext.MaskedEditText
-        android:id="@+id/editor"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:inputType="number"
-        android:hint="Hello World!"
-        app:mask="+7 \\d\\d\\d \\d\\d\\d-\\d\\d-\\d\\d"
-        app:forward_mask="true"/>`
+`        android:id="@+id/editor"
+`        android:layout_width="match_parent"
+`        android:layout_height="wrap_content"
+`        android:inputType="number"
+`        android:hint="Hello World!"
+`        app:mask="+7 \\d\\d\\d \\d\\d\\d-\\d\\d-\\d\\d"
+`        app:forward_mask="true"/>
 
 ## Supports mask symbols:
 * **\d** - Any digit
