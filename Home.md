@@ -6,7 +6,8 @@
         android:inputType="number"
         android:hint="Hello World!"
         app:mask="+7 \\d\\d\\d \\d\\d\\d-\\d\\d-\\d\\d"
-        app:forward_mask="true"/>`
+        app:forward_mask="true"/>
+`
 
 ## Supports mask symbols:
 * **\d** - Any digit
