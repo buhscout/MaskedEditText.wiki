@@ -1,4 +1,4 @@
-**Usage**
+# Usage
 
 <com.scout.maskededittext.MaskedEditText
         android:id="@+id/editor"
@@ -9,9 +9,9 @@
         app:mask="+7 \\d\\d\\d \\d\\d\\d-\\d\\d-\\d\\d"
         app:forward_mask="true"/>
 
-Supports mask symbols:
-        \d - Any digit
-        \c - Any char
-        \C - Uppercase char
+## Supports mask symbols:
+* **\d** - Any digit
+* **\c** - Any char
+* **\C** - Uppercase char
 
-If forward_mask is true, then mask symbols will be show before last entered symbol
+If **forward_mask** is true, then mask symbols will be show before last entered symbol
