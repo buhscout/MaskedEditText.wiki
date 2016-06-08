@@ -1,6 +1,7 @@
 # Usage
 
-`<com.scout.maskededittext.MaskedEditText
+`
+<com.scout.maskededittext.MaskedEditText
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:inputType="number"
