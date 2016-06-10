@@ -8,14 +8,14 @@ For use MaskedEditText library, add these dependency to the build.gradle of the 
 <dependency>
   <groupId>com.github.buhscout</groupId>
   <artifactId>maskededittext</artifactId>
-  <version>1.0.4</version>
+  <version>1.0.5</version>
   <type>pom</type>
 </dependency>
 ```
 ### Gradle
 ```
 dependencies {
-    compile 'com.github.buhscout:maskededittext:1.0.4'
+    compile 'com.github.buhscout:maskededittext:1.0.5'
 }
 ```
 
@@ -24,7 +24,7 @@ dependencies {
 E.g. for phone number with format +7 123 456-78-90:
 
 ```
-<com.scout.MaskedEditText
+<com.scout.widget.MaskedEditText
         android:layout_width="match_parent"
         android:layout_height="wrap_content"`
         app:mask="+7 \\d\\d\\d \\d\\d\\d-\\d\\d-\\d\\d"
